@@ -2,7 +2,7 @@
 title: "Car Care Blog: Detailing Tips & Guides — Oregon Detail Co"
 description: "Ceramic coating, paint correction and car care guides for Eugene and Springfield drivers, written by Oregon Detail Co's detailers."
 url: "https://oregondetail.com/blog"
-last_updated: "2026-11-13"
+last_updated: "2026-12-12"
 ---
 
 # Oregon Detail Co Blog — Car Care Tips for Oregon Drivers
@@ -10,6 +10,18 @@ last_updated: "2026-11-13"
 Guides on ceramic coating, paint protection and car care for Eugene, Springfield and Lane County drivers, written by Tanner Broady, founder of Oregon Detail Co.
 
 ## Posts
+
+### [How Much Does Car Detailing Cost in Eugene, OR?](https://oregondetail.com/blog/detailing-cost-eugene-oregon)
+
+*Tanner Broady · December 8, 2026*
+
+A full detail in Eugene runs $280 to $625 at Oregon Detail Co. See what the Deluxe, Classic and Ultimate packages include, what adds to the price, and which to choose.
+
+### [Should You Detail Your Car Before Selling It?](https://oregondetail.com/blog/detailing-before-selling-car-eugene)
+
+*Tanner Broady · December 8, 2026*
+
+Selling or trading in a car in Eugene? What buyers notice first, which detail to book, what to skip, and how a detail at Oregon Detail Co shows up on Carfax.
 
 ### [Single-Stage Paint on Classic Cars: What a Detailer Can Safely Do](https://oregondetail.com/blog/single-stage-paint-classic-cars)
 
