@@ -6,7 +6,7 @@ Each file has YAML frontmatter (title, description, canonical URL, last updated)
 
 - **Canonical source:** oregondetail.com. If anything here differs from the live site, the live site is correct.
 - **Summary for AI systems:** https://oregondetail.com/llms.txt
-- **Last refreshed:** November 18, 2026
+- **Last refreshed:** December 12, 2026
 
 | Folder | Page |
 | --- | --- |
@@ -30,5 +30,7 @@ Each file has YAML frontmatter (title, description, canonical URL, last updated)
 | `blog-single-stage-paint/` | https://oregondetail.com/blog/single-stage-paint-classic-cars |
 | `blog-best-time-ceramic-coating/` | https://oregondetail.com/blog/best-time-ceramic-coating-oregon |
 | `blog-rv-roof-care/` | https://oregondetail.com/blog/rv-roof-care-oregon |
+| `blog-detailing-cost/` | https://oregondetail.com/blog/detailing-cost-eugene-oregon |
+| `blog-selling-car/` | https://oregondetail.com/blog/detailing-before-selling-car-eugene |
 | `gift-certificate/` | https://oregondetail.com/store/p/giftcard |
 | `privacy-policy/` | https://oregondetail.com/privacy-policy |
