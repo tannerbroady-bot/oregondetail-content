@@ -2,7 +2,7 @@
 title: "Car Care Blog: Detailing Tips & Guides — Oregon Detail Co"
 description: "Ceramic coating, paint correction and car care guides for Eugene and Springfield drivers, written by Oregon Detail Co's detailers."
 url: "https://oregondetail.com/blog"
-last_updated: "2026-12-12"
+last_updated: "2026-12-13"
 ---
 
 # Oregon Detail Co Blog — Car Care Tips for Oregon Drivers
@@ -10,6 +10,12 @@ last_updated: "2026-12-12"
 Guides on ceramic coating, paint protection and car care for Eugene, Springfield and Lane County drivers, written by Tanner Broady, founder of Oregon Detail Co.
 
 ## Posts
+
+### [Mold in Your Car: Health Risks and How to Get It Out](https://oregondetail.com/blog/mold-in-car-eugene)
+
+*Tanner Broady · December 13, 2026*
+
+Mold in a car is more than a bad smell. Why it's a health concern, signs to look for, what not to do, and how Oregon Detail Co removes it at our indoor shop in Eugene.
 
 ### [How Much Does Car Detailing Cost in Eugene, OR?](https://oregondetail.com/blog/detailing-cost-eugene-oregon)
 
