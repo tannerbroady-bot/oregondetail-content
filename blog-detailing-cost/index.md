@@ -4,7 +4,7 @@ description: "A full detail in Eugene runs $280 to $625 at Oregon Detail Co. See
 url: "https://oregondetail.com/blog/detailing-cost-eugene-oregon"
 author: "Tanner Broady"
 date_published: "2026-12-08"
-last_updated: "2026-12-12"
+last_updated: "2026-12-13"
 ---
 
 # How Much Does Car Detailing Cost in Eugene, OR?
@@ -92,5 +92,7 @@ Heavy pet hair takes extra time. Severe pet hair removal starts at $50.
 ## Book a detail
 
 We're appointment-only at 860 Conger St, Unit 14 in Eugene, Monday to Friday, 9am to 6pm. [Book online](https://app.urable.com/virtual-shop/449XesryyzJ1FLYswv9K) or call [(541) 968-2804](tel:+15419682804). See every package on our [detail menu](https://oregondetail.com/service-menu).
+
+*A big thank-you to [Detailed Design Media](https://detaileddesignmedia.com/), the Eugene web design studio behind this website, for the beautiful design work.*
 
 *About the author: Tanner Broady founded Oregon Detail Co in Eugene in March 2016 and is an International Detailing Association (IDA) Certified Detailer. He has installed several hundred ceramic coatings, and his team details about 1,400 vehicles a year inside the shop's fully indoor 4,000 sq ft space at 860 Conger St.*
