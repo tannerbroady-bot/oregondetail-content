@@ -33,5 +33,6 @@ Each file has YAML frontmatter (title, description, canonical URL, last updated)
 | `blog-detailing-cost/` | https://oregondetail.com/blog/detailing-cost-eugene-oregon |
 | `blog-selling-car/` | https://oregondetail.com/blog/detailing-before-selling-car-eugene |
 | `blog-mold-in-car/` | https://oregondetail.com/blog/mold-in-car-eugene |
+| `blog-ppf-cost/` | https://oregondetail.com/blog/ppf-cost-eugene-oregon |
 | `gift-certificate/` | https://oregondetail.com/store/p/giftcard |
 | `privacy-policy/` | https://oregondetail.com/privacy-policy |
