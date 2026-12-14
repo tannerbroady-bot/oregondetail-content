@@ -29,6 +29,12 @@ A full detail in Eugene runs $280 to $625 at Oregon Detail Co. See what the Delu
 
 Selling or trading in a car in Eugene? What buyers notice first, which detail to book, what to skip, and how a detail at Oregon Detail Co shows up on Carfax.
 
+### [How Much Does Paint Protection Film (PPF) Cost in Eugene, OR?](https://oregondetail.com/blog/ppf-cost-eugene-oregon)
+
+*Tanner Broady · December 7, 2026*
+
+What PPF costs at Oregon Detail Co, what each of our four packages covers, and how to choose the right coverage for how you drive.
+
 ### [Single-Stage Paint on Classic Cars: What a Detailer Can Safely Do](https://oregondetail.com/blog/single-stage-paint-classic-cars)
 
 *Tanner Broady · November 13, 2026*
