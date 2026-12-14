@@ -2,12 +2,12 @@
 title: "Privacy Policy — Oregon Detail Co"
 description: "How Oregon Detail Co in Eugene, OR collects, uses and protects customer information from bookings, gift certificate purchases and website visits."
 url: "https://oregondetail.com/privacy-policy"
-last_updated: "2026-11-11"
+last_updated: "2026-12-13"
 ---
 
 # Privacy Policy
 
-*Effective November 13, 2026*
+*Effective December 13, 2026*
 
 Oregon Detail Co runs oregondetail.com. This page explains what information we collect, how we use it, and the choices you have. We keep it short on purpose.
 
@@ -27,8 +27,8 @@ Oregon Detail Co, 860 Conger St Unit 14, Eugene, OR 97402. Phone [(541) 968-2804
 ### Information collected automatically
 
 - **Website analytics:** our website host, Squarespace, uses cookies to record visits, such as the pages viewed, the type of device and browser, the general area you're visiting from, and the site that sent you here.
-- **Advertising measurement:** we use Google Ads. A Google tag on this site records when a visitor who clicked one of our ads clicks a "Book online" button. Google may set cookies to do this.
-- **Reviews and fonts:** our Google reviews are displayed through Elfsight, and our fonts load from Adobe. Both services receive basic technical information, such as your IP address, when a page loads.
+- **Advertising measurement:** we use Google Ads. A Google tag on this site records when a visitor who clicked one of our ads clicks a "Book online" button or completes a booking. Google may set cookies to do this.
+- **Fonts:** our fonts load from Adobe. Adobe receives basic technical information, such as your IP address, when a page loads.
 
 Our website has no contact forms or newsletter sign-ups.
 
@@ -52,7 +52,7 @@ We do not sell your personal information, and we do not share it with other comp
 - **Stripe:** card payment processing for the online store.
 - **Urable:** online booking, customer records and text messages.
 - **Google:** measuring the results of our ads.
-- **Elfsight and Adobe:** displaying reviews and fonts on the website.
+- **Adobe:** displaying fonts on the website.
 
 **Carfax:** we are a Carfax service center. We report the services we perform to Carfax by vehicle identification number (VIN), so the work appears in the vehicle's history report. We send only the VIN and the service details. We never send your name or contact information.
 
