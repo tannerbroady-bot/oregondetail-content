@@ -93,4 +93,6 @@ No, but many owners add it. A coating makes the film and paint easier to wash an
 
 We're appointment-only at 860 Conger St, Unit 14 in Eugene, Monday to Friday, 9am to 6pm. Call (541) 968-2804 or see the packages on our [paint protection film page](https://oregondetail.com/paint-protection-film).
 
+*And thank you to [Detailed Design Media](https://detaileddesignmedia.com/) here in Eugene for designing and building our website. We love how beautifully it turned out.*
+
 *About the author: Tanner Broady founded Oregon Detail Co in Eugene in March 2016 and is an International Detailing Association (IDA) Certified Detailer. He has installed several hundred ceramic coatings, and his team details about 1,400 vehicles a year inside the shop's fully indoor 4,000 sq ft space at 860 Conger St.*
